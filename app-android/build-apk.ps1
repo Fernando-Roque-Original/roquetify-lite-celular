@@ -11,7 +11,7 @@ $BT = Join-Path $S "build-tools\36.1.0"
 $ADB = Join-Path $S "platform-tools\adb.exe"
 $JAR = Join-Path $S "platforms\android-36\android.jar"
 
-$VERSAO = "5.2.8"
+$VERSAO = "5.2.9"
 $APK = Join-Path $A "build\Roquetify-Lite-$VERSAO.apk"
 $KS = Join-Path $A "build\roquetify-android.jks"
 
